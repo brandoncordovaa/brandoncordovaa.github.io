@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Digital media portfolio for Brandon Cordova">
+    <title>Brandon Cordova | Digital Media Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Digital Media Portfolio</p>
+        <h1>Brandon Cordova</h1>
+        <p class="introduction">
+          I am an art student exploring digital collage, illustration, logo design,
+          and 3D environments. This portfolio presents selected assignments and
+          experiments from my digital media coursework.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="portfolio" id="portfolio" aria-labelledby="portfolio-heading">
+        <h2 id="portfolio-heading">Selected Digital Media Assignments</h2>
+
+        <div class="gallery">
+          <article class="project">
+            <button class="project__image-button" type="button"
+              aria-label="Enlarge image for Digital Collage">
+              <img src="Images/digitalcollage.jpg" alt="Digital collage artwork">
+            </button>
+            <div class="project__text">
+              <h3>Digital Collage</h3>
+              <p>
+                A digital collage assignment exploring composition, layering,
+                color, and the combination of multiple visual sources.
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <button class="project__image-button" type="button"
+              aria-label="Enlarge image for Vector Logo">
+              <img src="Images/vectorlogo.jpg" alt="Vector logo design">
+            </button>
+            <div class="project__text">
+              <h3>Vector Logo</h3>
+              <p>
+                A logo design created with simple, scalable vector forms and
+                attention to visual identity, balance, and readability.
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <button class="project__image-button" type="button"
+              aria-label="Enlarge image for Bird's Head Study">
+              <img src="Images/birdshead.jpeg" alt="Bird's head digital artwork">
+            </button>
+            <div class="project__text">
+              <h3>Bird's Head Study</h3>
+              <p>
+                A digital artwork focused on observation, shape, texture, and
+                translating an animal subject into a stylized image.
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <button class="project__image-button" type="button"
+              aria-label="Enlarge image for Fountain Environment">
+              <img src="Images/fountainenvironmentblender.png" alt="Blender fountain environment">
+            </button>
+            <div class="project__text">
+              <h3>Fountain Environment</h3>
+              <p>
+                A 3D environment created in Blender, exploring modeling, lighting,
+                camera viewpoint, materials, and environmental composition.
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="video-wrapper">
+              <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/vnZbAi3L9k4?si=7-leYgIdjT5BJATF"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+            <div class="project__text">
+              <h3>Video Presentation</h3>
+              <p>A presentation of my digital media work.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Brandon Cordova</p>
+    </footer>
+
+    <dialog class="image-dialog" aria-labelledby="dialog-title">
+      <div class="image-dialog__toolbar">
+        <h2 id="dialog-title">Artwork preview</h2>
+        <button class="image-dialog__close" type="button" aria-label="Close enlarged image">
+          &times;
+        </button>
+      </div>
+      <img class="image-dialog__image" src="" alt="">
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
